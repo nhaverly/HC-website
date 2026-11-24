@@ -117,6 +117,11 @@ TEAM = [
 
 # Newest first. "tag" shows as the eyebrow on the article.
 POSTS = [
+    {"slug": "temporary-accommodation-tsar-children-target-council-funding",
+     "title": "A Temporary Accommodation Tsar Needs a Funding Plan, Not Just a Target",
+     "short": "A TA tsar needs a funding plan, not just a target",
+     "date": "2026-11-24", "tag": "Temporary accommodation",
+     "desc": "A coalition wants a TA tsar and a 25% cut in children in TA. Without fixing the 2011 subsidy cap and funding supply, councils will carry the risk."},
     {"slug": "ten-year-temporary-accommodation-leases-council-finance-ownership",
      "title": "Ten-Year TA Leases Can Cut Costs. Make Sure You Own Something at the End.",
      "short": "Ten-year TA leases: what do you own at the end?",
