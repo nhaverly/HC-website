@@ -117,6 +117,11 @@ TEAM = [
 
 # Newest first. "tag" shows as the eyebrow on the article.
 POSTS = [
+    {"slug": "temporary-accommodation-2027-28-finance-policy-statement-record-children",
+     "title": "Record Children in Temporary Accommodation, and a 2027-28 Funding Plan That Never Mentions It",
+     "short": "Record children in TA, and a funding plan silent on it",
+     "date": "2026-12-01", "tag": "Temporary accommodation",
+     "desc": "On 26 November, record TA figures and the 2027-28 finance policy statement landed on the same day. The statement never mentions temporary accommodation."},
     {"slug": "temporary-accommodation-tsar-children-target-council-funding",
      "title": "A Temporary Accommodation Tsar Needs a Funding Plan, Not Just a Target",
      "short": "A TA tsar needs a funding plan, not just a target",
