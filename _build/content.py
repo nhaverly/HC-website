@@ -625,7 +625,7 @@ S151_TAGS = {"Temporary accommodation", "HRA and rents", "Borrowing and treasury
              "Transactions", "Budget 2026", "Homelessness", "Social housing"}
 
 # Key figures panel: (label, figure, detail, source label, source url, as at)
-# Refreshed monthly by scheduled task, with Nick's approval. Checked 27 October 2026.
+# Refreshed monthly by scheduled task, with Nick's approval. Checked 2 December 2026.
 S151_FIGURES = [
     ("2024/25 audit opinions", "248 of 433",
      "issued were disclaimed or qualified, 240 of them because of the backstop. 185 were unmodified and 24 were still outstanding.",
@@ -645,9 +645,9 @@ S151_FIGURES = [
     ("Social rent cap, 2027/28", "4.5%",
      "the expected limit: September 2026 CPI of 3.5% plus 1%, under the Rent Standard. The Regulator confirms the limit each year.",
      "ONS", "https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/consumerpriceinflation/september2026", "21 October 2026"),
-    ("Bank Rate", "3.75%",
-     "held by the Bank of England's Monetary Policy Committee on 17 September 2026. CPI inflation was 3.5% in September.",
-     "Bank of England", "https://www.bankofengland.co.uk/monetary-policy/the-interest-rate-bank-rate", "17 September 2026"),
+    ("Bank Rate", "4%",
+     "raised by 0.25 percentage points by the Bank of England's Monetary Policy Committee on 5 November 2026, by a vote of 8 to 1. CPI inflation was 3.6% in October.",
+     "Bank of England", "https://www.bankofengland.co.uk/-/media/boe/files/monetary-policy-summary-and-minutes/2026/monetary-policy-summary-and-minutes-november-2026.pdf", "5 November 2026"),
 ]
 
 # Compare-your-council data: regenerate with _build/data_reserves.py and _build/data_audit.py
