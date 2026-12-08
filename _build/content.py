@@ -117,6 +117,11 @@ TEAM = [
 
 # Newest first. "tag" shows as the eyebrow on the article.
 POSTS = [
+    {"slug": "temporary-accommodation-intermediaries-768m-profit-council-ownership",
+     "title": "Councils Paid £768m to TA Middlemen Last Year. Ownership Is the Way Out.",
+     "short": "£768m to TA middlemen: ownership is the way out",
+     "date": "2026-12-08", "tag": "Temporary accommodation",
+     "desc": "A new report finds councils spent £768m with 237 TA intermediaries in 2025-26. The fix is owning the homes, not renting them back."},
     {"slug": "temporary-accommodation-2027-28-finance-policy-statement-record-children",
      "title": "Record Children in Temporary Accommodation, and a 2027-28 Funding Plan That Never Mentions It",
      "short": "Record children in TA, and a funding plan silent on it",
