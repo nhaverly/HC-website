@@ -117,6 +117,11 @@ TEAM = [
 
 # Newest first. "tag" shows as the eyebrow on the article.
 POSTS = [
+    {"slug": "record-council-homes-2025-26-thinner-pipeline-hra-funding",
+     "title": "Councils Delivered a Record 10,629 Homes. The Pipeline Behind Them Is Thinner.",
+     "short": "Record council homes, but a thinner pipeline",
+     "date": "2026-12-15", "tag": "Social housing",
+     "desc": "Councils delivered a record 10,629 affordable homes in 2025-26, but have started far fewer than they finished. What it means for HRA plans."},
     {"slug": "temporary-accommodation-intermediaries-768m-profit-council-ownership",
      "title": "Councils Paid £768m to TA Middlemen Last Year. Ownership Is the Way Out.",
      "short": "£768m to TA middlemen: ownership is the way out",
