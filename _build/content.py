@@ -117,6 +117,11 @@ TEAM = [
 
 # Newest first. "tag" shows as the eyebrow on the article.
 POSTS = [
+    {"slug": "council-housing-delivery-fund-60bn-temporary-accommodation-2028",
+     "title": "£60bn for Council Homes Is Welcome. Temporary Accommodation Cannot Wait Until 2028.",
+     "short": "£60bn for council homes, but TA cannot wait to 2028",
+     "date": "2026-12-22", "tag": "Social housing",
+     "desc": "The new £60bn Council Housing Delivery Fund starts in April 2028. Councils face almost £3bn a year in TA costs until then. What to do now."},
     {"slug": "record-council-homes-2025-26-thinner-pipeline-hra-funding",
      "title": "Councils Delivered a Record 10,629 Homes. The Pipeline Behind Them Is Thinner.",
      "short": "Record council homes, but a thinner pipeline",
