@@ -117,6 +117,11 @@ TEAM = [
 
 # Newest first. "tag" shows as the eyebrow on the article.
 POSTS = [
+    {"slug": "exceptional-financial-support-temporary-accommodation-borrow-to-own",
+     "title": "Exceptional Financial Support Is Borrowing to Pay the Bills. On TA, Borrow to Own Instead.",
+     "short": "EFS borrows to pay bills. On TA, borrow to own",
+     "date": "2026-12-29", "tag": "Borrowing and treasury",
+     "desc": "More councils are borrowing to balance budgets, with TA among the pressures. Why borrowing to own homes beats borrowing to pay nightly rates."},
     {"slug": "council-housing-delivery-fund-60bn-temporary-accommodation-2028",
      "title": "£60bn for Council Homes Is Welcome. Temporary Accommodation Cannot Wait Until 2028.",
      "short": "£60bn for council homes, but TA cannot wait to 2028",
