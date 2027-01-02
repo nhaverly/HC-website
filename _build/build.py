@@ -1195,7 +1195,7 @@ def s151_insights_html(pg):
     <div class="ins-grid">
       <figure class="ins">
         <figcaption><h3>The audit backlog, and the backstop</h3>
-        <p>Only {worst['timely']} of {worst['councils']} council audits for {worst['year']} were signed by the statutory deadline. Backstop dates have pushed completion to {latest['pct']:.0f}% for {latest['year']}, but PSAA reports that more than half of the 2024/25 opinions issued by the end of March 2026 were disclaimed or qualified.</p></figcaption>
+        <p>Only {worst['timely']} of {worst['councils']} council audits for {worst['year']} were signed by the statutory deadline. Backstop dates have pushed completion to {latest['pct']:.0f}% for {latest['year']}, but PSAA reports that more than half of the 2024/25 opinions issued by the end of September 2026 were disclaimed or qualified.</p></figcaption>
         <p class="ins-key"><span class="ki"><span class="k1"></span>Signed by the statutory deadline</span> <span class="ki"><span class="k2"></span>Signed by the backstop date</span></p>
         <div class="ins-chart"><canvas id="chartAudit" role="img" aria-label="Bar chart of the share of council audits signed by the deadline or backstop, by year"></canvas></div>
         <details><summary>Show the data</summary><div class="table-wrap"><table class="rates ins-t"><thead><tr><th scope="col">Accounts</th><th scope="col">Measured against</th><th scope="col">Signed in time</th><th scope="col">Share</th></tr></thead><tbody id="tblAudit"></tbody></table></div></details>

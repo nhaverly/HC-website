@@ -645,34 +645,34 @@ S151_TAGS = {"Temporary accommodation", "HRA and rents", "Borrowing and treasury
              "Transactions", "Budget 2026", "Homelessness", "Social housing"}
 
 # Key figures panel: (label, figure, detail, source label, source url, as at)
-# Refreshed monthly by scheduled task, with Nick's approval. Checked 27 October 2026.
+# Refreshed monthly by scheduled task, with Nick's approval. Checked 2 January 2027.
 S151_FIGURES = [
-    ("2024/25 audit opinions", "248 of 433",
-     "issued were disclaimed or qualified, 240 of them because of the backstop. 185 were unmodified and 24 were still outstanding.",
-     "PSAA", "https://www.psaa.co.uk/2026/05/may-2026-update/", "31 March 2026"),
-    ("Non-ringfenced reserves", "£31.1bn",
-     "held by English councils at 31 March 2026, up £0.9bn in the year. Councils added £660m to reserves in 2025-26, after drawing £766m in 2024-25.",
-     "MHCLG revenue outturn", "https://www.gov.uk/government/statistics/local-authority-revenue-expenditure-and-financing-england-2025-to-2026-first-release/local-authority-revenue-expenditure-and-financing-england-2025-to-2026-first-release", "17 September 2026"),
+    ("2024/25 audit opinions", "256 of 443",
+     "issued were disclaimed or qualified, 248 of them because of the backstop. 187 were unmodified and 14 were still outstanding.",
+     "PSAA", "https://www.psaa.co.uk/wp-content/uploads/2026/12/Audit-Contract-Monitoring-Report-for-the-2024-25-audits_Final.pdf", "30 September 2026"),
+    ("Non-ringfenced reserves", "£31.0bn",
+     "held by English councils at 31 March 2026, up £0.9bn in the year. Councils added £663m to reserves in 2025-26, after drawing £746m in 2024-25.",
+     "MHCLG revenue outturn", "https://www.gov.uk/government/statistics/local-authority-revenue-expenditure-and-financing-england-2025-to-2026-second-release/local-authority-revenue-expenditure-and-financing-england-2025-to-2026-first-release", "10 December 2026"),
     ("Exceptional Financial Support", "36 councils",
      "have in-principle support for 2026-27, worth around £1.5bn in total.",
      "GOV.UK", "https://www.gov.uk/guidance/exceptional-financial-support-for-local-authorities-for-2026-27", "updated 18 August 2026"),
     ("Homelessness spending", "£2.3bn",
      "net in 2025-26, two thirds of councils' net housing spending outside the HRA. Gross spending was £4.0bn.",
-     "MHCLG revenue outturn", "https://www.gov.uk/government/statistics/local-authority-revenue-expenditure-and-financing-england-2025-to-2026-first-release/local-authority-revenue-expenditure-and-financing-england-2025-to-2026-first-release", "17 September 2026"),
+     "MHCLG revenue outturn", "https://www.gov.uk/government/statistics/local-authority-revenue-expenditure-and-financing-england-2025-to-2026-second-release/local-authority-revenue-expenditure-and-financing-england-2025-to-2026-first-release", "10 December 2026"),
     ("Default council tax referendum limits", "3% + 2%",
-     "core principle plus adult social care precept, 2026-27 to 2028-29. These are the defaults: a number of councils have different limits or exemptions under the settlement, so check your own council's position.",
-     "Core spending power note", "https://www.gov.uk/government/publications/explanatory-note-on-core-spending-power-final-local-government-finance-settlement-2026-27-to-2028-29/explanatory-note-on-core-spending-power-final-local-government-finance-settlement-2026-27-to-2028-29", "February 2026"),
+     "core principle plus adult social care precept, confirmed for 2027-28 in the provisional settlement. A number of councils have different limits or exemptions, including six proposed at 5% plus £150, so check your own council's position.",
+     "Core spending power note", "https://www.gov.uk/government/publications/explanatory-note-on-core-spending-power-provisional-local-government-finance-settlement-2027-to-2029/explanatory-note-on-core-spending-power-provisional-local-government-finance-settlement-2027-to-2029", "17 December 2026"),
     ("Social rent cap, 2027/28", "4.5%",
      "the expected limit: September 2026 CPI of 3.5% plus 1%, under the Rent Standard. The Regulator confirms the limit each year.",
      "ONS", "https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/consumerpriceinflation/september2026", "21 October 2026"),
-    ("Bank Rate", "3.75%",
-     "held by the Bank of England's Monetary Policy Committee on 17 September 2026. CPI inflation was 3.5% in September.",
-     "Bank of England", "https://www.bankofengland.co.uk/monetary-policy/the-interest-rate-bank-rate", "17 September 2026"),
+    ("Bank Rate", "4%",
+     "held by the Bank of England's Monetary Policy Committee on 17 December 2026, by a vote of 5 to 4, with four members voting to raise it to 4.25%. CPI inflation was 3.6% in November.",
+     "Bank of England", "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026", "17 December 2026"),
 ]
 
 # Compare-your-council data: regenerate with _build/data_reserves.py and _build/data_audit.py
 S151_RESERVES_YEAR = "2025-26"
-S151_RESERVES_PUBLISHED = "17 September 2026"
+S151_RESERVES_PUBLISHED = "10 December 2026"
 
 # Data insights: England total non-ringfenced reserves (other earmarked, adjusted where MHCLG provides it,
 # plus unallocated) at 31 March, and net revenue expenditure for the year, £bn. From each year's
@@ -682,5 +682,5 @@ S151_RESERVES_TREND = [
     ("31 March 2023", 31.53, 64.99),
     ("31 March 2024", 30.47, 70.09),
     ("31 March 2025", 30.38, 74.35),
-    ("31 March 2026", 31.14, 76.74),
+    ("31 March 2026", 31.04, 76.50),
 ]
